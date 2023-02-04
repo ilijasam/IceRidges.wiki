@@ -79,6 +79,18 @@ The step of fist estimating hourly LI thickness is skipped. Draft PDF is made di
 
 8. It is important to acknowledge that the automated procedure for determining level ice thickness (modes) is not flawless and may result in some inaccuracies. To mitigate this, it is necessary to conduct a manual review of the results and make any necessary corrections. This manual review is performed in a subsequent script.
 
+# S004_ResultsVisualAnalysis
+
+This script is used for visual observation of the results obtained from S003. The script loops through the week. User can navigate through a season's results using NumPad as instructed below.
+
+```matlab
+% Instructions for looping through the weeks
+%     - run the script
+%     - NumPad1 for going one week back
+%     - NumPad2 for going one week forward
+%     - Esc for stopping the loop
+```
+
 
 
 
