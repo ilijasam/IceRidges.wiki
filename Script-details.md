@@ -63,7 +63,7 @@ For each week level ice thickness is estimated by finding the absolute mode LI_A
 * If the following variable is set to `estimate_hourly = 0;` 
 The step of fist estimating hourly LI thickness is skipped. Draft PDF is made directly on  ULS draft signal.
 
-6. ```D = [];             %   deepest keel estimate``` is calculated by making an exponential distribution of the week's ridges and probabilistically determining what would be the expected deepest keel given the distribution and the number of present ridges. 
+6. ```D = [];             %   deepest keel estimate``` is calculated by making an exponential distribution of the week's ridges and probabilistically determining what would be the expected deepest keel given the distribution and the number of present ridges. This variable is not used directly in Samardžija & Høyland (2023).
 
 7. This section is crucial as it outlines the parameters for determining the deepest mode. The parameters specified dictate that modes deeper than 3 meters will be disregarded, and modes with a vertical axis value less than 0.25 will also be disregarded in order to eliminate erroneous modes that may occur.
 
