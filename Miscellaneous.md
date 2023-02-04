@@ -1,6 +1,10 @@
+This page contains the description of miscellaneous parts of scripts.
+
+***
+
 ##### RC data - folder
 
-This folder containes data with identified ridges (draft and time of occurance).
+This folder contains data with identified ridges (draft and time of occurrence).
 
 ##### Figure locations
 
