@@ -28,9 +28,11 @@ For example ```loc_yrs{4} = [14]``` finds the dataset **uls14d_draft.mat** in th
 MatFilesFolder = 'c:\Users\ilijas\OneDrive - NTNU\PhD\IceRidges\MAT files';
 ```
 
-2. Splits the data into weeks (if ```level_ice_statistics_days = 7;```).
+2. Data files stored in ```MatFilesFolder``` have naming format `uls + two digits for year + letter for location (a,b,c,d) + _draft.mat` . The code, particularly the looping portion, must be redone if a different format for the data files is utilized.
 
-3. Each week becomes a data point with the following variables extracted:
+3. Data is divided into weeks (given that variable ```level_ice_statistics_days = 7;```).
+
+4. Each week becomes a data point with the following variables extracted:
 
 ```matlab
     LI_DM = [];         %   level ice estimate
@@ -50,13 +52,20 @@ MatFilesFolder = 'c:\Users\ilijas\OneDrive - NTNU\PhD\IceRidges\MAT files';
     LOCSall = [];       %   all of the distribution's peaks locations
 ```
 
-4. For each week level ice thickness is estimated by finding the absolute mode LI_AM and the deepest mode LI_DM method (see figure below for an example on how these modes were calculated for draft signal with one day length). The process starts by finding the thickness estimates for 3-hour intervals (```level_ice_time = 3;```) and then creating a probability density function for the thickness estimates of the whole week (```level_ice_statistics_days = 7;```) based on the 3-hour intervals.
+5. There are two methods for calculating level ice thickness depending on whether `estimate_hourly = 1;` is set to 1 or 0.  In Samardžija & Høyland (2023), the method defined in `estimate_hourly = 1;` is used.
+
+* If the following variable is set to `estimate_hourly = 1;` 
+For each week level ice thickness is estimated by finding the absolute mode LI_AM and the deepest mode LI_DM method (see figure below for an example on how these modes were calculated for draft signal with one day length). The process starts by finding the thickness estimates for 3-hour intervals (```level_ice_time = 3;```) and then creating a probability density function for the thickness estimates of the whole week (```level_ice_statistics_days = 7;```) based on the 3-hour intervals.
 
 ![image](https://user-images.githubusercontent.com/124308255/216758825-56ea8b77-f8ad-4613-926f-b3b8a3a32b0b.png)
 
-5. ```D = [];             %   deepest keel estimate``` is calculated by making an exponential distribution of the week's ridges and probabilistically determining what would be the expected deepest keel given the distribution and the number of present ridges. 
 
-6. This section is crucial as it outlines the parameters for determining the deepest mode. The parameters specified dictate that modes deeper than 3 meters will be disregarded, and modes with a vertical axis value less than 0.25 will also be disregarded in order to eliminate erroneous modes that may occur.
+* If the following variable is set to `estimate_hourly = 0;` 
+The step of fist estimating hourly LI thickness is skipped. Draft PDF is made directly on  ULS draft signal.
+
+6. ```D = [];             %   deepest keel estimate``` is calculated by making an exponential distribution of the week's ridges and probabilistically determining what would be the expected deepest keel given the distribution and the number of present ridges. 
+
+7. This section is crucial as it outlines the parameters for determining the deepest mode. The parameters specified dictate that modes deeper than 3 meters will be disregarded, and modes with a vertical axis value less than 0.25 will also be disregarded in order to eliminate erroneous modes that may occur.
 
 ```matlab
                 [pks,locs] = findpeaks(f,xi);                           % intensities and locations of all modes
@@ -68,6 +77,8 @@ MatFilesFolder = 'c:\Users\ilijas\OneDrive - NTNU\PhD\IceRidges\MAT files';
                 end
 ```
 
-7. It is important to acknowledge that the automated procedure for determining level ice thickness (modes) is not flawless and may result in some inaccuracies. To mitigate this, it is necessary to conduct a manual review of the results and make any necessary corrections. This manual review is performed in a subsequent script.
+8. It is important to acknowledge that the automated procedure for determining level ice thickness (modes) is not flawless and may result in some inaccuracies. To mitigate this, it is necessary to conduct a manual review of the results and make any necessary corrections. This manual review is performed in a subsequent script.
+
+
 
 
