@@ -10,7 +10,7 @@ This code is demonstrative example of how to use the RC.m function that is found
 
 RC.m function is used for example in S003 script for identifying the ridges.
 
-# S003_
+# S003_ExtractWeeklyData
 
 This scripts analyses ULS draft signal. Some details about how the script is working are given below.
 
