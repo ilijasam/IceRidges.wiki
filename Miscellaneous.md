@@ -20,3 +20,29 @@ Most of the scripts use ```office_screens```  variable to switch to double scree
             end
 ```
 
+##### myfig(a,b) 
+
+This function opens a figure with predefined settings, aimed to eliminate the repetitive definition of settings for each figure.
+
+a - Figure number
+
+b - Clear figure?
+
+Code:
+
+```matlab
+%% This function loads my personal preferences for MATLAB FIGURES
+% Created by: IS, 02.03.2023
+
+function fig = myfig(num,c)
+pause(0.1)
+    fig = figure(num);
+    if c == 1
+        clf
+    end
+    set(gcf,'color','w')
+    hold on
+    grid on
+    box on
+end
+```
