@@ -1,7 +1,14 @@
 This page contains the description of miscellaneous parts of scripts.
 
 ***
-##### MAT files folder
+# MATLAB Toolboxes
+
+To use the scripts, the following toolboxes must be installed and available for use:
+
+* Signal Processing Toolbox
+* Statistics and Machine Learning Toolbox
+
+# MAT files folder
 
 In several scripts, you will be asked to specify the location where the .mat files containing the ULS draft data are stored. This location can be specified in the following manner:
 
@@ -15,11 +22,11 @@ You can create these .mat files by using S001 and the ULS draft data available a
 
 
 
-##### RC data - folder
+# RC data - folder
 
 This folder contains data with identified ridges (draft and time of occurrence).
 
-##### Figure locations
+# Figure locations
 
 The location of figures is working well with double screen with 2560x1440 resolution. If this is not the case for the user, the figure locations should be adjusted (typical part of code where this can be done is shown below).
 
@@ -33,7 +40,7 @@ Most of the scripts use ```office_screens```  variable to switch to double scree
             end
 ```
 
-##### myfig(a,b) 
+# myfig(a,b) 
 
 This function opens a figure with predefined settings, aimed to eliminate the repetitive definition of settings for each figure.
 
