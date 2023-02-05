@@ -1,6 +1,19 @@
 This page contains the description of miscellaneous parts of scripts.
 
 ***
+##### MAT files folder
+
+In several scripts, you will be asked to specify the location where the .mat files containing the ULS draft data are stored. This location can be specified in the following manner:
+
+Example code: 
+```matlab 
+MatFilesFolder = 'c:\Users\ilijas\OneDrive - NTNU\PhD\IceRidges\MAT files';
+``` 
+
+You can create these .mat files by using S001 and the ULS draft data available at [https://www2.whoi.edu/site/beaufortgyre/data/mooring-data/](https://www2.whoi.edu/site/beaufortgyre/data/mooring-data/)
+
+
+
 
 ##### RC data - folder
 
