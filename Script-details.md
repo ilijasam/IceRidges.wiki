@@ -117,7 +117,7 @@ You have the option to load previous manual corrections and make additions or mo
 
 ```matlab
 load('Results\results1')                    % !!! LOAD RESULTS FROM S003
-load('Results\ManualCorrection_3.mat')    % !!! LOAD PREVIOUS MANUAL CORRECTION RESULTS (IF AVAILABLE)
+load('Results\ManualCorrection_3.mat')      % !!! LOAD PREVIOUS MANUAL CORRECTION RESULTS (IF AVAILABLE)
 ```
 
 
