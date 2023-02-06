@@ -1,6 +1,13 @@
 This page contains the description of miscellaneous parts of scripts.
 
 ***
+# epp.m
+
+This function creates an exceedence probability plot (e.g., red points in the figure below).
+
+![image](https://user-images.githubusercontent.com/124308255/216913005-5bdbc07b-fc04-48a7-b493-811fcf236103.png)
+
+
 # MATLAB Toolboxes
 
 To use the scripts, the following toolboxes must be installed and available for use:
