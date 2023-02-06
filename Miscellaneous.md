@@ -8,6 +8,7 @@ To use the scripts, the following toolboxes must be installed and available for 
 * Signal Processing Toolbox
 * Statistics and Machine Learning Toolbox
 * Mapping Toolbox
+* Image Processing Toolbox
 
 # MAT files folder
 
