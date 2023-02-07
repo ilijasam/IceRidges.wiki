@@ -67,7 +67,7 @@ The step of fist estimating hourly LI thickness is skipped. Draft PDF is made di
 
 7. This section is crucial as it outlines the parameters for determining the deepest mode. The parameters specified dictate that modes deeper than 3 meters will be disregarded, and modes with a vertical axis value less than 0.25 will also be disregarded in order to eliminate erroneous modes that may occur.
 
-The influence of threshold imposed in `pks>0.25` can be analyzed in S008_MaxModeThresholdAnalysis.
+The influence of threshold imposed in `pks>0.25` can be analyzed in S008_ModeThresholdAnalysis.
 
 ```matlab
                 [pks,locs] = findpeaks(f,xi);                           % intensities and locations of all modes
