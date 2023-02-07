@@ -1,6 +1,15 @@
 This page contains the description of miscellaneous parts of scripts.
 
 ***
+# FigureScripts
+
+This folder contains scripts for making figures from [Samardžija & Høyland (2023)](https://doi.org/10.1016/j.oceaneng.2022.113593).
+
+
+# Supporting Files folder
+
+This folder contains mostly external scripts found on [MATLAB File Exchange](https://se.mathworks.com/matlabcentral/fileexchange/) and some of house-made scripts. 
+
 # epp.m
 
 This function creates an exceedence probability plot (e.g., red points in the figure below).
