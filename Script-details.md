@@ -120,4 +120,7 @@ load('Results\results1')                    % !!! LOAD RESULTS FROM S003
 load('Results\ManualCorrection_3.mat')      % !!! LOAD PREVIOUS MANUAL CORRECTION RESULTS (IF AVAILABLE)
 ```
 
+# S006_PreliminaryAnalysisAndSimulation
+
+This code generates multiple figures utilized in the initial analysis phase. Additionally, it conducts some preliminary simulations.
 
